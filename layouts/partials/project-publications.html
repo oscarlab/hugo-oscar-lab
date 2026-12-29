@@ -1,5 +1,5 @@
 {{ $baseUrl := .Site.BaseURL }}
-{{ $project := .Params.Title }}
+{{ $project := .Title }}
 {{ $.Scratch.Set "print_section" "true"}}
 <div style="display: inline-block;">
 {{ range where .Site.Pages "Type" "publications" }}

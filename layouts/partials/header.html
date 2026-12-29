@@ -21,7 +21,7 @@
             <div id="navbar" >
                 <ul class="nav">
                     <!-- <ul class="nav navbar-nav"> -->
-                    <li {{ if .IsHome }}class="active"{{ end }}><a href="{{ $baseUrl }}/">Home</a></li>
+                    <li {{ if .IsHome }}class="active"{{ end }}><a href="{{ "/" | absURL }}">Home</a></li>
                     {{ $url := .Permalink }}
                     {{ with .Site.Menus.main }}
                     {{ range $menu := . }}

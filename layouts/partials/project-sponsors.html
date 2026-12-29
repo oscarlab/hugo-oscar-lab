@@ -4,7 +4,7 @@
 <div>
 {{ range $sponsor := .Params.sponsors}}
 	{{ range where $site.Pages "Type" "sponsors" }}
-		{{ if (eq $sponsor .Params.title) }}
+		{{ if (eq $sponsor .Title) }}
 			{{ if (eq ($.Scratch.Get "print_section") "true") }}
 				<h5> Sponsors </h5>
 				{{ $.Scratch.Set "sponsor_exists" "true" }}

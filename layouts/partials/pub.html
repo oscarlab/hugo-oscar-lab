@@ -1,6 +1,6 @@
 <div class="pub">
 	<div style="padding-bottom: 10px; vertical-align: middle;">
-		<b>{{ .Params.title | markdownify }}</b>
+		<b>{{ .Title | markdownify }}</b>
 		<br>
 		{{ partial "authors.html" . }}
 		{{ .Params.rest_of_bib }}
